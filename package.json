@@ -1,0 +1,26 @@
+{
+  "name": "demoblaze-playwright-e2e",
+  "version": "1.0.0",
+  "description": "Automatización E2E del modal de contacto de Demoblaze usando Playwright + TypeScript y patrón POM",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui"
+  },
+  "keywords": [
+    "playwright",
+    "e2e",
+    "automation",
+    "typescript",
+    "qa",
+    "pom"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.43.0",
+    "@types/node": "^20.12.7",
+    "typescript": "^5.4.5"
+  }
+}
